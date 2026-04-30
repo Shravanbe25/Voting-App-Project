@@ -4,7 +4,7 @@ if (!userId) {
   localStorage.setItem("userId", userId);
 }
 
-const API = "https://YOUR-RENDER-URL.onrender.com";
+const API = "https://voting-app-project.onrender.com";
 
 // CREATE
 async function createPoll() {
